@@ -63,7 +63,7 @@ const 背景色 = '#efb4b4';
 const 本地存储等级们钥匙 = 'cosmere-ex-levels';
 const 保存文件名 = `[三界宙旅者][三界宙制霸].png`;
 
-const 宽 = 1134;
+const 宽 = 1320;
 const 高 = 976;
 const 比 = 二;
 const 最小间距 = 6;

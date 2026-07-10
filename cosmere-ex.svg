@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1134 976">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 976">
 <style></style>
 <style>
 text{
@@ -33,7 +33,7 @@ text{
 #地区 path[level="1"]{fill:#88AEFF;}
 .st18{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;}
 </style>
-<text x="425" y="119" id="标题">三界宙制霸</text>
+<text x="510" y="119" id="标题">三界宙制霸</text>
 <g id="地区">
 	<path id="秘史" class="st18" d="M747.5,456.3v66.3h206v-66.3H747.5z"/>
 	<path id="永世英雄" class="st18" d="M747.5,371.8v85h206v-85H747.5z"/>
@@ -51,17 +51,27 @@ text{
 	<path id="渡誓" class="st18" d="M212,450.3v85h206v-85H212z"/>
 	<path id="光辉真言" class="st18" d="M212,365.3v85h206v-85H212z"/>
 	<path id="王者之路" class="st18" d="M212,280.3v85h206v-85H212z"/>
-	<path id="晨瑛" class="st18" d="M124.1,502.3v64.9H236v-64.9L124.1,502.3L124.1,502.3z"/>
+	<path id="晨瑛" class="st18" d="M124.1,585v64.9H236v-64.9L124.1,585L124.1,585z"/>
 	<path id="缘舞" class="st18" d="M395.3,417.8v64.9h111.9v-64.9H395.3z"/>
 
-	<path id="地狱森林" class="st18" d="M38.1,148.3v66.3h294.5v-66.3H38.1z"/>
+	<path id="地狱森林" class="st18" d="M38.1,120v66.3h294.5v-66.3H38.1z"/>
 	<path id="黄昏第六子" class="st18" d="M767.9,652.9v66.3h184v-66.3H767.9z"/>
-	<path id="白沙" class="st18" d="M38.1,342.3v85H166v-85H38.1z"/>
+	<path id="白沙" class="st18" d="M38.1,492v85H166v-85H38.1z"/>
 	<path id="破战者" class="st18" d="M509.7,699.5v85h206v-85H509.7z"/>
 
-	<path id="伊岚翠" class="st18" d="M211.7,675v85h206v-85H211.7z"/>
-	<path id="伊岚翠的希望" class="st18" d="M48.6,695.1v44.7H240v-44.7H48.6z"/>
-	<path id="皇帝魂" class="st18" d="M323,760v66.3h138.7V760H323z"/>
+	<path id="伊岚翠" class="st18" d="M211.7,710v85h206v-85H211.7z"/>
+	<path id="伊岚翠的希望" class="st18" d="M48.6,730.1v44.7H240v-44.7H48.6z"/>
+	<path id="皇帝魂" class="st18" d="M323,795v66.3h138.7V795H323z"/>
+
+	<path id="初版龙钢" class="st18" d="M38.1,192v85H204.1v-85H38.1z"/>
+	<path id="初版王道" class="st18" d="M38.1,297v85H204.1v-85H38.1z"/>
+	<path id="白沙文字版" class="st18" d="M38.1,402v85H204.1v-85H38.1z"/>
+	<path id="风与真言" class="st18" d="M212,620.3v85h206v-85H212z"/>
+	<path id="翡翠海的特莱斯" class="st18" d="M1020,201.8v85h206v-85H1020z"/>
+	<path id="节俭巫师的中古英格兰生存指南" class="st18" d="M1020,286.8v66.3h280v-66.3H1020z"/>
+	<path id="由美与梦魇画师" class="st18" d="M1020,353.1v85h206v-85H1020z"/>
+	<path id="日耀之人" class="st18" d="M1020,438.1v85h206v-85H1020z"/>
+	<path id="黑烬岛" class="st18" d="M1020,523.1v85h206v-85H1020z"/>
 </g>
 <g id="地名">
 	<text transform="matrix(1 0 0 1 773.551 499.2676)" class="fs24">迷雾之子: 秘史</text>
@@ -80,35 +90,45 @@ text{
 	<text transform="matrix(1 0 0 1 287.8783 502.4105)" class="fs30">渡誓</text>
 	<text transform="matrix(1 0 0 1 258.4172 419.2483)" class="fs30">光辉真言</text>
 	<text transform="matrix(1 0 0 1 257.2596 335.33)" class="fs30">王者之路</text>
-	<text transform="matrix(1 0 0 1 150.5794 543.3971)" class="fs30">晨瑛</text>
+	<text transform="matrix(1 0 0 1 150.5794 626.3971)" class="fs30">晨瑛</text>
 	<text transform="matrix(1 0 0 1 421.1864 459.337)" class="fs30">缘舞</text>
 
-	<text transform="matrix(1 0 0 1 78.0015 188.8073)" class="fs24">地狱森林的寂静幽影</text>
+	<text transform="matrix(1 0 0 1 78.0015 160.8073)" class="fs24">地狱森林的寂静幽影</text>
 	<text transform="matrix(1 0 0 1 800.1367 696.0002)" class="fs24">黄昏第六子</text>
-	<text transform="matrix(1 0 0 1 72.0547 395.8245)" class="fs30">白沙</text>
+	<text transform="matrix(1 0 0 1 72.0547 545.8245)" class="fs30">白沙</text>
 	<text transform="matrix(1 0 0 1 569.2501 752.2004)" class="fs30">破战者</text>
 
-	<text transform="matrix(1 0 0 1 268.0001 727.0005)" class="fs30">伊岚翠</text>
-	<text transform="matrix(1 0 0 1 71.1273 725.0005)" class="fs24">伊岚翠的希望</text>
-	<text transform="matrix(1 0 0 1 358.6659 802.6237)" class="fs24">皇帝魂</text>
+	<text transform="matrix(1 0 0 1 268.0001 762.0005)" class="fs30">伊岚翠</text>
+	<text transform="matrix(1 0 0 1 71.1273 760.0005)" class="fs24">伊岚翠的希望</text>
+	<text transform="matrix(1 0 0 1 358.6659 837.6237)" class="fs24">皇帝魂</text>
+
+	<text transform="matrix(1 0 0 1 55 245)" class="fs30">初版龙钢</text>
+	<text transform="matrix(1 0 0 1 55 350)" class="fs30">初版王道</text>
+	<text transform="matrix(1 0 0 1 42 455)" class="fs24">白沙(文字版)</text>
+	<text transform="matrix(1 0 0 1 258.1679 673.3768)" class="fs30">风与真言</text>
+	<text transform="matrix(1 0 0 1 1035 254.8237)" class="fs24">翡翠海的特莱斯</text>
+	<text transform="matrix(1 0 0 1 1025 330.142)" class="fs24">节俭巫师的中古英格兰生存指南</text>
+	<text transform="matrix(1 0 0 1 1035 406.2483)" class="fs24">由美与梦魇画师</text>
+	<text transform="matrix(1 0 0 1 1080 491.33)" class="fs30">日耀之人</text>
+	<text transform="matrix(1 0 0 1 1080 576.3768)" class="fs30">黑烬岛</text>
 </g>
 <a href="https://coppermind.huijiwiki.com/wiki/%E4%B8%89%E7%95%8C%E5%AE%99%E6%97%85%E8%80%85" target="_blank">
 	<text transform="matrix(1 0 0 1 37 937)" class="fs30">三界宙旅者·十八神瑛团</text>
 </a>
 <text id="分数" x="35" y="883">分数</text>
 <g id="等级">
-	<path fill="#FF7E7E" d="M983,524h120v50H983V524z"/>
-	<path fill="#FFB57E" d="M983,574h120v50H983V574z"/>
-	<path fill="#FFE57E" d="M983,624h120v50H983V624z"/>
-	<path fill="#A8FFBE" d="M983,674h120v50H983V674z"/>
-	<path fill="#88AEFF" d="M983,724h120v50H983V724z"/>
-	<path fill="#FFF" d="M983,774h120v50H983V774z"/>
-	<path class="边框" d="M983,522h120v304H983V522z"/>
-	<text transform="matrix(1 0 0 1 1000 558)" class="fs30">精研５</text>
-	<text transform="matrix(1 0 0 1 1000 609)" class="fs30">Ｎ刷４</text>
-	<text transform="matrix(1 0 0 1 1000 659)" class="fs30">读完３</text>
-	<text transform="matrix(1 0 0 1 1000 709)" class="fs30">在读２</text>
-	<text transform="matrix(1 0 0 1 1000 759)" class="fs30">听过１</text>
-	<text transform="matrix(1 0 0 1 1000 809)" class="fs30">没印象</text>
+	<path fill="#FF7E7E" d="M1190,524h120v50H1190V524z"/>
+	<path fill="#FFB57E" d="M1190,574h120v50H1190V574z"/>
+	<path fill="#FFE57E" d="M1190,624h120v50H1190V624z"/>
+	<path fill="#A8FFBE" d="M1190,674h120v50H1190V674z"/>
+	<path fill="#88AEFF" d="M1190,724h120v50H1190V724z"/>
+	<path fill="#FFF" d="M1190,774h120v50H1190V774z"/>
+	<path class="边框" d="M1190,522h120v304H1190V522z"/>
+	<text transform="matrix(1 0 0 1 1207 558)" class="fs30">精研５</text>
+	<text transform="matrix(1 0 0 1 1207 609)" class="fs30">Ｎ刷４</text>
+	<text transform="matrix(1 0 0 1 1207 659)" class="fs30">读完３</text>
+	<text transform="matrix(1 0 0 1 1207 709)" class="fs30">在读２</text>
+	<text transform="matrix(1 0 0 1 1207 759)" class="fs30">听过１</text>
+	<text transform="matrix(1 0 0 1 1207 809)" class="fs30">没印象</text>
 </g>
 </svg>
